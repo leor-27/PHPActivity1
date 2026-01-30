@@ -1,0 +1,24 @@
+label {
+    display: block;
+}
+
+.fields {
+    padding-bottom: 20px;
+}
+
+.email {
+    margin-top: -12px;
+    margin-left: 90px;
+}
+
+th {
+    padding-top: 30px;
+}
+
+td {
+    padding-top: 10px;
+}
+
+th, td {
+    padding-right: 60px;
+}
